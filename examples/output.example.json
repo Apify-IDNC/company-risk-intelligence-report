@@ -1,0 +1,44 @@
+{
+    "runMetadata": {
+        "requestedAt": "2026-02-08T00:00:00.000Z",
+        "primaryCountry": "US",
+        "searchEngines": [
+            "duckduckgo"
+        ]
+    },
+    "reports": [
+        {
+            "entity": {
+                "name": "Acme Corporation",
+                "type": "company",
+                "country": "US"
+            },
+            "riskScore": 25.5,
+            "riskLevel": "low",
+            "confidence": 0.46,
+            "pillarScores": {
+                "registry": 15,
+                "sanctions": 5,
+                "courts": 10,
+                "news": 55,
+                "social": 45
+            },
+            "evidence": [
+                {
+                    "sourceType": "news",
+                    "title": "Example adverse media mention",
+                    "url": "https://example.com/article",
+                    "publishedAt": "2026-02-01T00:00:00.000Z",
+                    "retrievedAt": "2026-02-08T00:00:00.000Z",
+                    "snippet": "Example evidence snippet.",
+                    "country": "US",
+                    "tags": [
+                        "duckduckgo"
+                    ],
+                    "confidence": 0.4
+                }
+            ],
+            "insightSummary": "Example summary showing key risks, confidence, and strongest evidence."
+        }
+    ]
+}

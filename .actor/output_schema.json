@@ -1,0 +1,18 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Company Risk Intelligence Output",
+    "properties": {
+        "datasetItems": {
+            "type": "string",
+            "title": "Dataset items",
+            "description": "Structured per-entity risk reports.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?clean=true&format=json"
+        },
+        "runConsole": {
+            "type": "string",
+            "title": "Run console",
+            "description": "Run logs and diagnostics.",
+            "template": "{{links.consoleRunUrl}}"
+        }
+    }
+}

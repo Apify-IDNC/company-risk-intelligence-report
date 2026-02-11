@@ -1,0 +1,44 @@
+{
+    "actorSpecification": 1,
+    "fields": {
+        "entityName": { "type": "string", "title": "Entity Name" },
+        "entityType": { "type": "string", "title": "Entity Type" },
+        "riskScore": { "type": "number", "title": "Risk Score" },
+        "riskLevel": { "type": "string", "title": "Risk Level" },
+        "primaryCountry": { "type": "string", "title": "Primary Country" },
+        "summary": { "type": "string", "title": "Summary" },
+        "sourcesCount": { "type": "integer", "title": "Sources Count" },
+        "evidenceCount": { "type": "integer", "title": "Evidence Count" },
+        "lastUpdated": { "type": "string", "title": "Last Updated" }
+    },
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "entityName",
+                    "entityType",
+                    "riskScore",
+                    "riskLevel",
+                    "primaryCountry",
+                    "sourcesCount",
+                    "evidenceCount",
+                    "lastUpdated"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "entityName": { "label": "Entity", "format": "text" },
+                    "entityType": { "label": "Type", "format": "text" },
+                    "riskScore": { "label": "Score", "format": "number" },
+                    "riskLevel": { "label": "Level", "format": "text" },
+                    "primaryCountry": { "label": "Country", "format": "text" },
+                    "sourcesCount": { "label": "Sources", "format": "number" },
+                    "evidenceCount": { "label": "Evidence", "format": "number" },
+                    "lastUpdated": { "label": "Updated", "format": "datetime" }
+                }
+            }
+        }
+    }
+}

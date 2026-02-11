@@ -1,0 +1,48 @@
+{
+    "title": "Company Risk Intelligence Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "entityName": {
+            "title": "Entity Name",
+            "type": "string",
+            "description": "Company legal name or full individual name.",
+            "editor": "textfield",
+            "prefill": "Acme Corporation"
+        },
+        "entityType": {
+            "title": "Entity Type",
+            "type": "string",
+            "description": "Choose whether this is a company or an individual.",
+            "editor": "select",
+            "enum": ["company", "individual"],
+            "default": "company"
+        },
+        "country": {
+            "title": "Country",
+            "type": "string",
+            "description": "Current version supports US screening.",
+            "editor": "select",
+            "enum": ["US"],
+            "default": "US"
+        },
+        "searchEngine": {
+            "title": "Search Engine",
+            "type": "string",
+            "description": "Select the provider used for adverse media discovery.",
+            "editor": "select",
+            "enum": ["duckduckgo", "bing", "google"],
+            "default": "duckduckgo"
+        },
+        "maxEvidenceItemsPerSource": {
+            "title": "Evidence Depth",
+            "type": "integer",
+            "description": "How many evidence items to keep per source class.",
+            "editor": "number",
+            "minimum": 10,
+            "maximum": 50,
+            "default": 25
+        }
+    },
+    "required": ["entityName"]
+}

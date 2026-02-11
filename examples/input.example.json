@@ -1,0 +1,7 @@
+{
+    "entityName": "Acme Corporation",
+    "entityType": "company",
+    "country": "US",
+    "searchEngine": "duckduckgo",
+    "maxEvidenceItemsPerSource": 15
+}

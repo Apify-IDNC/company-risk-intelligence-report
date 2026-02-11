@@ -1,0 +1,7 @@
+{
+    "apify-default-dataset-item": {
+        "eventTitle": "Risk report output item",
+        "eventDescription": "Synthetic event charged for each report item stored in the default dataset, including AI summary generation cost.",
+        "eventPriceUsd": 0.01
+    }
+}
